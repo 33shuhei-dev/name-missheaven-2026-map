@@ -151,7 +151,7 @@ export default function OuenPage() {
         <p className="small">本選は 11/17〜11/23（<a href={FAQ_START} target="_blank" rel="noopener noreferrer nofollow ugc">公式FAQ</a>）。使わなかった票は、持ち越せません（<a href={NAVI} target="_blank" rel="noopener noreferrer nofollow ugc">ヘブンnavi</a>）。順位への効き方は、見立てで、確認できていません。</p>
 
         <h3 id="d3">③ 倍率：ネット予約を、どう考えるか</h3>
-        <p className="keypoint">倍率は、「投票先のキャストを、ネット予約で実際に利用した」人にだけ付きます。</p>
+        <p className="keypoint">倍率は、エントリーしているキャストを、ネット予約で利用した人に付きます（1回で2倍、4回以上、または投票期間中の利用で3倍）。</p>
         <div className="vgrid">
           <div className="vcard"><b>倍率がない人も、たくさんいる</b><p>電話予約・姫予約は、対象外です。倍率がなくても、あなたの票は、ちゃんと届いています。</p></div>
           <div className="vcard"><b>無理に、利用しなくていい</b><p>票のために、お金や時間を、無理に使わない。続けられる範囲で。</p></div>
