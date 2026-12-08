@@ -1,0 +1,72 @@
+[
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/ogp/missekichika/2026final_start.png",
+  "file": "rules_images/2026final_start.png",
+  "fetchedAt": "2026-12-08T09:33:51+09:00",
+  "status": 200,
+  "sha256": "9b87400152078ca346960439ed446b6ec56e8367b3f258241e9b3620f13a4184"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026/bg-member_benefits_preliminary_result.png",
+  "file": "rules_images/2026_bg-member_benefits_preliminary_result.png",
+  "fetchedAt": "2026-12-08T09:33:53+09:00",
+  "status": 200,
+  "sha256": "b6b13952d4e4eb00eb130b55148441487cc0948a09c22533ee8a716f96e6f7a0"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026/intro-contents_01.png",
+  "file": "rules_images/2026_intro-contents_01.png",
+  "fetchedAt": "2026-12-08T09:33:55+09:00",
+  "status": 200,
+  "sha256": "510fb2292b79cfc74a96aa5ee66be820da6307681e3744be73103ad981c14d77"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026/intro-contents_02.png",
+  "file": "rules_images/2026_intro-contents_02.png",
+  "fetchedAt": "2026-12-08T09:33:57+09:00",
+  "status": 200,
+  "sha256": "fc93f18777393659e0bb114be1d0cbcd1e18a9f432ad594327107f96ad9e0212"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026/intro-contents_03.png",
+  "file": "rules_images/2026_intro-contents_03.png",
+  "fetchedAt": "2026-12-08T09:34:00+09:00",
+  "status": 200,
+  "sha256": "601127901cbe9740a531a5d9d9d4c440350c0f39cab49fcc1b0337848ac76057"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026/intro-contents_04.png",
+  "file": "rules_images/2026_intro-contents_04.png",
+  "fetchedAt": "2026-12-08T09:34:02+09:00",
+  "status": 200,
+  "sha256": "8dd0680326c5b8d1f3d68994cb3f8f852fb681d460d867e71e8e50ae2abf9b59"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026/intro-contents_05.png",
+  "file": "rules_images/2026_intro-contents_05.png",
+  "fetchedAt": "2026-12-08T09:34:04+09:00",
+  "status": 200,
+  "sha256": "2f902b0615a8b26e63f6d299996cfe52a40b64edda8b91bd25e9079be8414dd2"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026/member_benefits.png",
+  "file": "rules_images/2026_member_benefits.png",
+  "fetchedAt": "2026-12-08T09:34:06+09:00",
+  "status": 200,
+  "sha256": "8fa90584e6b1719ec50544c7c42169b88f900d6b2970c0bbbbb478b2c692a9db"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026final_start/menesth_top_key_visual.png",
+  "file": "rules_images/2026final_start_menesth_top_key_visual.png",
+  "fetchedAt": "2026-12-08T09:34:09+09:00",
+  "status": 200,
+  "sha256": "f14a5b227ecd081b257a0f790e7299f0498e43f5086ef0102e353c686fd77c64"
+ },
+ {
+  "url": "https://dv6drgre1bci1.cloudfront.net/systemfiles.ranking-deli.jp/assets/img/user/pc/missekichika/2026final_start/top_key_visual.png",
+  "file": "rules_images/2026final_start_top_key_visual.png",
+  "fetchedAt": "2026-12-08T09:34:11+09:00",
+  "status": 200,
+  "sha256": "cc70952ffa03f24db42e304aa1885c0c56357601c2c981c6dcfaf66090e2ddac"
+ }
+]

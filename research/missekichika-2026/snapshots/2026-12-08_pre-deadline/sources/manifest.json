@@ -1,0 +1,16 @@
+[
+ {
+  "url": "https://ekichikanavi.com/eki/article1176/",
+  "file": "sources/ekichikanavi.com_eki_article1176.html.gz",
+  "fetchedAt": "2026-12-08T09:34:31+09:00",
+  "status": 200,
+  "sha256": "bceec8eb12955dd8a6a7edf23b8aed9dc367d422d38765afeb9d275d310a01b1"
+ },
+ {
+  "url": "https://ranking-deli.jp/notebook/article25075/",
+  "file": "sources/ranking-deli.jp_notebook_article25075.html.gz",
+  "fetchedAt": "2026-12-08T09:34:34+09:00",
+  "status": 200,
+  "sha256": "137d38c44d6ed114256db85a9e2431338db0eddaf3a7a5d64d00878feff6b952"
+ }
+]
