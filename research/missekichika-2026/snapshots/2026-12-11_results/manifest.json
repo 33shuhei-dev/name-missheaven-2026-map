@@ -1,0 +1,627 @@
+{
+ "purpose": "ミス駅ちか総選挙2026 全国決勝の結果発表（12/11 12:00）直後の公式ページ",
+ "deadline": "2026-12-08T14:59:00+09:00",
+ "pages": [
+  {
+   "url": "https://ranking-deli.jp/missekichika/",
+   "file": "html/top.html.gz",
+   "fetchedAt": "2026-12-11T12:03:25+09:00",
+   "status": 200,
+   "bytes": 154316,
+   "sha256": "ea7029ce32c519bbc0d89038fbfdf4e30a05ebf944d9ddf798fef1f935bf7b2c",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/",
+   "file": "html/hokkaido_tohoku.html.gz",
+   "fetchedAt": "2026-12-11T12:03:29+09:00",
+   "status": 200,
+   "bytes": 504648,
+   "sha256": "7e98162938e7c8f8697bbcb53e68530994682af84228b91d1e122ea09fe5baf5",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/",
+   "file": "html/kanto.html.gz",
+   "fetchedAt": "2026-12-11T12:03:34+09:00",
+   "status": 200,
+   "bytes": 803556,
+   "sha256": "b9ec30de5fd2612b56f263ebb0e2556504f087da8160384121ab6099b7270d73",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/",
+   "file": "html/chubu.html.gz",
+   "fetchedAt": "2026-12-11T12:03:39+09:00",
+   "status": 200,
+   "bytes": 634115,
+   "sha256": "1d9ca8050ffbcfe9575843124b14d3090281a74238271fc99d6658903ebe3adb",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/",
+   "file": "html/kansai.html.gz",
+   "fetchedAt": "2026-12-11T12:03:44+09:00",
+   "status": 200,
+   "bytes": 723710,
+   "sha256": "c50af1373872edcd9362142aaeeeef17bfc9e961cf98a486a8c73a45a7b3f165",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/",
+   "file": "html/chugoku_shikoku.html.gz",
+   "fetchedAt": "2026-12-11T12:03:48+09:00",
+   "status": 200,
+   "bytes": 525024,
+   "sha256": "9efb8621721c7c06b333d565bc20f05ae0e1d7cb5aa14f5c200d15a013eaf97a",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/",
+   "file": "html/kyushu_okinawa.html.gz",
+   "fetchedAt": "2026-12-11T12:03:53+09:00",
+   "status": 200,
+   "bytes": 838970,
+   "sha256": "11e841fde436634ad3ac87e93e5d151b680631a01654946b7533eff1eabb0ce0",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category1/",
+   "file": "html/hokkaido_tohoku_category1.html.gz",
+   "fetchedAt": "2026-12-11T12:03:55+09:00",
+   "status": 502,
+   "bytes": 524,
+   "sha256": "311531734a617089da26f33a00b04c59f7f43ec730022c19fb7dbb1c0c86e551",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category2/",
+   "file": "html/hokkaido_tohoku_category2.html.gz",
+   "fetchedAt": "2026-12-11T12:04:01+09:00",
+   "status": 200,
+   "bytes": 115033,
+   "sha256": "b67ac2e15042238fb1a6266dbf174fd875f5ba1bf7752546f37cdf81c2e0bbac",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category3/",
+   "file": "html/hokkaido_tohoku_category3.html.gz",
+   "fetchedAt": "2026-12-11T12:04:05+09:00",
+   "status": 200,
+   "bytes": 267943,
+   "sha256": "536122ca3e907d09edf77f633069f8ffba0d0ed2cc3c8599d4cec22e75eb6c2f",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category4/",
+   "file": "html/hokkaido_tohoku_category4.html.gz",
+   "fetchedAt": "2026-12-11T12:04:09+09:00",
+   "status": 200,
+   "bytes": 287293,
+   "sha256": "d490388c15a839f3fdc98d2502c65c5f1020800083bdd33c0dafd50676397520",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category6/",
+   "file": "html/hokkaido_tohoku_category6.html.gz",
+   "fetchedAt": "2026-12-11T12:04:13+09:00",
+   "status": 200,
+   "bytes": 204323,
+   "sha256": "a3d2b88a5c7ea66d2f917a819c57348da53b41dc62dc44d538228c9f6ccf017e",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category7/",
+   "file": "html/hokkaido_tohoku_category7.html.gz",
+   "fetchedAt": "2026-12-11T12:04:18+09:00",
+   "status": 200,
+   "bytes": 277010,
+   "sha256": "33c434e96a784d855b3d03493f2d05beded9ecdf85e4fd61222eefb38e0524b7",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category8/",
+   "file": "html/hokkaido_tohoku_category8.html.gz",
+   "fetchedAt": "2026-12-11T12:04:21+09:00",
+   "status": 200,
+   "bytes": 89342,
+   "sha256": "4d535c56ea25cb2925e58da8939d62eb27917f62dd60c5799f50dbda7b48d0b5",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category9/",
+   "file": "html/hokkaido_tohoku_category9.html.gz",
+   "fetchedAt": "2026-12-11T12:04:25+09:00",
+   "status": 200,
+   "bytes": 220126,
+   "sha256": "1486fbb4bddd41079a74f76a462ef0a63e4bc5c48d308b9eb5cbe12519387842",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category1/",
+   "file": "html/kanto_category1.html.gz",
+   "fetchedAt": "2026-12-11T12:04:30+09:00",
+   "status": 200,
+   "bytes": 772358,
+   "sha256": "4b9378ffc8fd639c03fad54d319906f62f2208ba47a63bcc6eba8e91787c18a4",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category2/",
+   "file": "html/kanto_category2.html.gz",
+   "fetchedAt": "2026-12-11T12:04:35+09:00",
+   "status": 200,
+   "bytes": 638842,
+   "sha256": "2316457338700a3121245d65c1bafad27ef25327ac338bd1ae61186530031f05",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category3/",
+   "file": "html/kanto_category3.html.gz",
+   "fetchedAt": "2026-12-11T12:04:39+09:00",
+   "status": 200,
+   "bytes": 345473,
+   "sha256": "a68f36b19922cc063c168993d4f1f3f9ee22e0c219ef66737e283de9219986c8",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category4/",
+   "file": "html/kanto_category4.html.gz",
+   "fetchedAt": "2026-12-11T12:04:43+09:00",
+   "status": 200,
+   "bytes": 620509,
+   "sha256": "850901e5a2bfdff68b655f5ca97c39c6b8cdc3ef65c1c2db229e4201fe845cfc",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category6/",
+   "file": "html/kanto_category6.html.gz",
+   "fetchedAt": "2026-12-11T12:04:48+09:00",
+   "status": 200,
+   "bytes": 560852,
+   "sha256": "116764c03ee98bfea73b073a436946207a66ad19eb1eddf6660e0d8630e44692",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category7/",
+   "file": "html/kanto_category7.html.gz",
+   "fetchedAt": "2026-12-11T12:04:53+09:00",
+   "status": 200,
+   "bytes": 834852,
+   "sha256": "2e954e963eee742d74e78da60abf79a76a11c549598dfcb86d841b003bc67aaa",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category8/",
+   "file": "html/kanto_category8.html.gz",
+   "fetchedAt": "2026-12-11T12:04:57+09:00",
+   "status": 200,
+   "bytes": 314387,
+   "sha256": "7666ab825837ea79468b0b927c6e5f3f7f0a5615417036b14d72d2ae36bfa08f",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kanto/category9/",
+   "file": "html/kanto_category9.html.gz",
+   "fetchedAt": "2026-12-11T12:05:01+09:00",
+   "status": 200,
+   "bytes": 722946,
+   "sha256": "256918b6491bdf0ba5cb519d937cc36f7447b22f13bec48053fed0766a8bc0da",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category1/",
+   "file": "html/chubu_category1.html.gz",
+   "fetchedAt": "2026-12-11T12:05:05+09:00",
+   "status": 200,
+   "bytes": 346304,
+   "sha256": "2f5c74ceb7aa2e4f6b46841c1ddf5b68c517e4e4e308693663e9430d8346a505",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category2/",
+   "file": "html/chubu_category2.html.gz",
+   "fetchedAt": "2026-12-11T12:05:09+09:00",
+   "status": 200,
+   "bytes": 247870,
+   "sha256": "8515af68142052a8198f40a0b1fea26649da48289d934b0acb868e166f9f5eba",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category3/",
+   "file": "html/chubu_category3.html.gz",
+   "fetchedAt": "2026-12-11T12:05:13+09:00",
+   "status": 200,
+   "bytes": 302358,
+   "sha256": "e7948ddd632a0ceffa33c63422c7dea0da7021aef927d22451d1dd1b51b2d95f",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category4/",
+   "file": "html/chubu_category4.html.gz",
+   "fetchedAt": "2026-12-11T12:05:19+09:00",
+   "status": 200,
+   "bytes": 226810,
+   "sha256": "5985a6eec0c91c0771759365c8ed456ba3920e6362d0c4803ad50617444dda2c",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category6/",
+   "file": "html/chubu_category6.html.gz",
+   "fetchedAt": "2026-12-11T12:05:23+09:00",
+   "status": 200,
+   "bytes": 220621,
+   "sha256": "32d298f59f62f68e92d9027ae295d41bfc5ed8d78847fdeb005d54418eaedb65",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category7/",
+   "file": "html/chubu_category7.html.gz",
+   "fetchedAt": "2026-12-11T12:05:27+09:00",
+   "status": 200,
+   "bytes": 307302,
+   "sha256": "d5c408f87a46ca441795f099f73c682fc60b512428015185b752a5049fb6881a",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category8/",
+   "file": "html/chubu_category8.html.gz",
+   "fetchedAt": "2026-12-11T12:05:31+09:00",
+   "status": 200,
+   "bytes": 188924,
+   "sha256": "cdbdeb11888e6fc8c2ba5c953d4da5d7cfa68ffc6991bb7271ebdfa3c9ae31ae",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chubu/category9/",
+   "file": "html/chubu_category9.html.gz",
+   "fetchedAt": "2026-12-11T12:05:36+09:00",
+   "status": 200,
+   "bytes": 255597,
+   "sha256": "2827bbc00d77e7be62ae63c315834494090c823fbd98ff0780eb0e8b83f38d04",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category1/",
+   "file": "html/kansai_category1.html.gz",
+   "fetchedAt": "2026-12-11T12:05:40+09:00",
+   "status": 200,
+   "bytes": 262420,
+   "sha256": "4147a3e3d0477b94aaaec6cf07116e566a180c661227ddf103084dfe9f05baf0",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category2/",
+   "file": "html/kansai_category2.html.gz",
+   "fetchedAt": "2026-12-11T12:05:44+09:00",
+   "status": 200,
+   "bytes": 171581,
+   "sha256": "afd5c51f2166e8a4784d07e754e69f75629fa35885d09c2bcb5a6dfc042dd3b2",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category3/",
+   "file": "html/kansai_category3.html.gz",
+   "fetchedAt": "2026-12-11T12:05:48+09:00",
+   "status": 200,
+   "bytes": 270226,
+   "sha256": "6c78008f83063caf14e58b27747591b38d4c30f13fcc96794843c76f50ffa061",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category4/",
+   "file": "html/kansai_category4.html.gz",
+   "fetchedAt": "2026-12-11T12:05:52+09:00",
+   "status": 200,
+   "bytes": 237800,
+   "sha256": "a29bcd847ae1719bd3068e466ed11ba1748c97882e573fd7fbbc91b4b1791baa",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category6/",
+   "file": "html/kansai_category6.html.gz",
+   "fetchedAt": "2026-12-11T12:05:57+09:00",
+   "status": 200,
+   "bytes": 266136,
+   "sha256": "56f600e0777df0d394ce08ecb80d7e8c8991311eaf067ad0be03ed83970ed9c9",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category7/",
+   "file": "html/kansai_category7.html.gz",
+   "fetchedAt": "2026-12-11T12:06:01+09:00",
+   "status": 200,
+   "bytes": 415316,
+   "sha256": "765387824131396ddabaa4129e971872121ab7e9989fd913a696be87b09a7d43",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category8/",
+   "file": "html/kansai_category8.html.gz",
+   "fetchedAt": "2026-12-11T12:06:06+09:00",
+   "status": 200,
+   "bytes": 151349,
+   "sha256": "41b1a8c310ac70cfae12ed9ce9a68b54a67bc36f2a2bae54d7668781477345e9",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kansai/category9/",
+   "file": "html/kansai_category9.html.gz",
+   "fetchedAt": "2026-12-11T12:06:10+09:00",
+   "status": 200,
+   "bytes": 335540,
+   "sha256": "327a6f9ea2f39a9b4e54b1a45e3a7892f89286b0bf3dd9077db07d437fa73f07",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category1/",
+   "file": "html/chugoku_shikoku_category1.html.gz",
+   "fetchedAt": "2026-12-11T12:06:13+09:00",
+   "status": 200,
+   "bytes": 225728,
+   "sha256": "9665860388ad42ce5a2c27d8bbc1844dbdfa85ce8be0a6e9442f93112fbee6d0",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category2/",
+   "file": "html/chugoku_shikoku_category2.html.gz",
+   "fetchedAt": "2026-12-11T12:06:18+09:00",
+   "status": 200,
+   "bytes": 154676,
+   "sha256": "9a1034fbda11a7c5bc5f52c9f4f5f73025d3ade3bc7f17ad6605eed64af5226d",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category3/",
+   "file": "html/chugoku_shikoku_category3.html.gz",
+   "fetchedAt": "2026-12-11T12:06:21+09:00",
+   "status": 200,
+   "bytes": 260011,
+   "sha256": "41c59c3caca11724c5862c04f49fdb1d17bcdf12e361bead382b3fdd6aed1747",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category4/",
+   "file": "html/chugoku_shikoku_category4.html.gz",
+   "fetchedAt": "2026-12-11T12:06:25+09:00",
+   "status": 200,
+   "bytes": 207338,
+   "sha256": "441d3433ceaf9da5cba69d265fc447de58b039c69ee895e3f2ace1c45e55507d",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category6/",
+   "file": "html/chugoku_shikoku_category6.html.gz",
+   "fetchedAt": "2026-12-11T12:06:29+09:00",
+   "status": 200,
+   "bytes": 177297,
+   "sha256": "161a5327b444a71bb6761131cc21ec058235708d3bb01262270f2babdf874888",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category7/",
+   "file": "html/chugoku_shikoku_category7.html.gz",
+   "fetchedAt": "2026-12-11T12:06:33+09:00",
+   "status": 200,
+   "bytes": 299195,
+   "sha256": "7e7202e539a75c0913806d5c74936424e5dcebcc755c4f9330691df8487f7d33",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category8/",
+   "file": "html/chugoku_shikoku_category8.html.gz",
+   "fetchedAt": "2026-12-11T12:06:39+09:00",
+   "status": 200,
+   "bytes": 81370,
+   "sha256": "a071dbdc9d4f0466708ba5af9e65880e4a57a7de9c7d6a1b4d7eb74435e03e5c",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/chugoku_shikoku/category9/",
+   "file": "html/chugoku_shikoku_category9.html.gz",
+   "fetchedAt": "2026-12-11T12:06:43+09:00",
+   "status": 200,
+   "bytes": 221812,
+   "sha256": "64eee6120a1eafc11850ecaf7fc2e54a234247a562586c785eca97b32ddbc4aa",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category1/",
+   "file": "html/kyushu_okinawa_category1.html.gz",
+   "fetchedAt": "2026-12-11T12:06:47+09:00",
+   "status": 200,
+   "bytes": 380863,
+   "sha256": "10bfc869388507a174cdd874040ccc87ef4c88b64ea70387ea4b4571a3f67040",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category2/",
+   "file": "html/kyushu_okinawa_category2.html.gz",
+   "fetchedAt": "2026-12-11T12:06:51+09:00",
+   "status": 200,
+   "bytes": 438450,
+   "sha256": "8387f9e0732f0703ae5c16d3450e03a5698a4a967fc2fa6b4887c796bdb5a886",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category3/",
+   "file": "html/kyushu_okinawa_category3.html.gz",
+   "fetchedAt": "2026-12-11T12:06:55+09:00",
+   "status": 200,
+   "bytes": 316073,
+   "sha256": "35f71e9281ba07d7c7490107421f1e575a6a54c9b845ce8a62a31392914220a2",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category4/",
+   "file": "html/kyushu_okinawa_category4.html.gz",
+   "fetchedAt": "2026-12-11T12:07:00+09:00",
+   "status": 200,
+   "bytes": 275140,
+   "sha256": "77ea8eb9b5cb851a3ec3cfce3fd857002c4a2f787bf4a294c1da6909afc696ab",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category6/",
+   "file": "html/kyushu_okinawa_category6.html.gz",
+   "fetchedAt": "2026-12-11T12:07:04+09:00",
+   "status": 200,
+   "bytes": 223393,
+   "sha256": "9e00f3bdbbf8f898fcd02f8823a9ba82ddc6990d76daee8f3ccf1ec40b7bb0ec",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category7/",
+   "file": "html/kyushu_okinawa_category7.html.gz",
+   "fetchedAt": "2026-12-11T12:07:08+09:00",
+   "status": 200,
+   "bytes": 446515,
+   "sha256": "de0aba88762551c7574bab5b609c7bafc4a15a6e7d0e48bd3ac5d07a81707099",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category8/",
+   "file": "html/kyushu_okinawa_category8.html.gz",
+   "fetchedAt": "2026-12-11T12:07:12+09:00",
+   "status": 200,
+   "bytes": 219304,
+   "sha256": "e47cf982d912888d5c0a59a1fa551d657db1deaa40edbb19425b95e0fb291c2f",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/kyushu_okinawa/category9/",
+   "file": "html/kyushu_okinawa_category9.html.gz",
+   "fetchedAt": "2026-12-11T12:07:16+09:00",
+   "status": 200,
+   "bytes": 252922,
+   "sha256": "25643c165d66d353641f99cfdc18adf3500adb1303e89ad8fa4f3c870b647031",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/menesth/",
+   "file": "html/menesth.html.gz",
+   "fetchedAt": "2026-12-11T12:07:19+09:00",
+   "status": 200,
+   "bytes": 105292,
+   "sha256": "dad91fa683ee2b7ce8a43abb80345af2758c609c7c04d1b3463215082ad56cc8",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/menesth/hokkaido_tohoku/",
+   "file": "html/menesth_hokkaido_tohoku.html.gz",
+   "fetchedAt": "2026-12-11T12:07:22+09:00",
+   "status": 200,
+   "bytes": 214438,
+   "sha256": "385814c96aa60bad5e0316fdfd0dfaf7d350993c4f03f7afef04610bf202d7a6",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/menesth/kanto/",
+   "file": "html/menesth_kanto.html.gz",
+   "fetchedAt": "2026-12-11T12:07:25+09:00",
+   "status": 200,
+   "bytes": 817975,
+   "sha256": "2635a3fdc34871bb52eb79f4219d4c5bbb796e22fd2f8a0359fe197f38791520",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/menesth/chubu/",
+   "file": "html/menesth_chubu.html.gz",
+   "fetchedAt": "2026-12-11T12:07:27+09:00",
+   "status": 200,
+   "bytes": 408875,
+   "sha256": "5a7abe896bdcde0f4c6a23072a9954b1ca239a9518773d55d5d2da597e664762",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/menesth/kansai/",
+   "file": "html/menesth_kansai.html.gz",
+   "fetchedAt": "2026-12-11T12:07:31+09:00",
+   "status": 200,
+   "bytes": 1131537,
+   "sha256": "86ca4828e451d326bc92a972b212745df354505356b57d6a9ba8b19c9e45a009",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/menesth/chugoku_shikoku/",
+   "file": "html/menesth_chugoku_shikoku.html.gz",
+   "fetchedAt": "2026-12-11T12:07:33+09:00",
+   "status": 200,
+   "bytes": 448538,
+   "sha256": "1ce6ee44ebbb4a9af6c133778ac2e5e762f9fae466f41d3926780c4dd61fe583",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/menesth/kyushu_okinawa/",
+   "file": "html/menesth_kyushu_okinawa.html.gz",
+   "fetchedAt": "2026-12-11T12:07:37+09:00",
+   "status": 200,
+   "bytes": 3206634,
+   "sha256": "691a8b5ec63747547913914fe7e8102280497c407834b6bd2fc3f24a0b20cdca",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/2026/list/",
+   "file": "html/2026_list.html.gz",
+   "fetchedAt": "2026-12-11T12:07:57+09:00",
+   "status": 200,
+   "bytes": 4961300,
+   "sha256": "47909266e081d28922b96181dd0bc4d24fdc6778a0a1cbe3c25b19b0208a384c",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/2026/list/hokkaido_tohoku/",
+   "file": "html/2026_list_hokkaido_tohoku.html.gz",
+   "fetchedAt": "2026-12-11T12:08:04+09:00",
+   "status": 200,
+   "bytes": 436614,
+   "sha256": "a952b9abfca36fffd2bf693add7e6faf2e1a21f8beb2ab16970c6cfd477f6fa9",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/2026/list/kanto/",
+   "file": "html/2026_list_kanto.html.gz",
+   "fetchedAt": "2026-12-11T12:08:08+09:00",
+   "status": 200,
+   "bytes": 1457742,
+   "sha256": "6ffe154289b6de4712c0a6ff919fba0c8580b411cf543839b813419471851ba3",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/2026/list/chubu/",
+   "file": "html/2026_list_chubu.html.gz",
+   "fetchedAt": "2026-12-11T12:08:15+09:00",
+   "status": 200,
+   "bytes": 645790,
+   "sha256": "4f607b0e14230a6cdda8b6bdaff5392d0dfc73b35ce667da4aeca8469f4da53d",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/2026/list/kansai/",
+   "file": "html/2026_list_kansai.html.gz",
+   "fetchedAt": "2026-12-11T12:08:18+09:00",
+   "status": 200,
+   "bytes": 697590,
+   "sha256": "8f0573547a3a43acce9202e56956c18030ec7317c09e0921bc8fa3750a464658",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/2026/list/chugoku_shikoku/",
+   "file": "html/2026_list_chugoku_shikoku.html.gz",
+   "fetchedAt": "2026-12-11T12:08:24+09:00",
+   "status": 200,
+   "bytes": 489410,
+   "sha256": "100c853af8774caf47b5289b96d4b5ce990e6b228d346df36f4cfc5f00fe8ff3",
+   "error": null
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/2026/list/kyushu_okinawa/",
+   "file": "html/2026_list_kyushu_okinawa.html.gz",
+   "fetchedAt": "2026-12-11T12:08:30+09:00",
+   "status": 200,
+   "bytes": 1285768,
+   "sha256": "4f2f98b13c9f93ffcfd15747b32665ada56a1ec174a2585f78e5610ecf8169df",
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "purpose": "結果発表で新しくできた全国の部門別ページと、本取得で502だったページの取り直し",
+ "pages": [
+  {
+   "url": "https://ranking-deli.jp/missekichika/category1/",
+   "file": "extra/category1.html.gz",
+   "fetchedAt": "2026-12-11T12:08:44+09:00",
+   "status": 200,
+   "bytes": 108019,
+   "sha256": "8b5ab26680755b1b14efa07f785967d80254b5fa93682c3a71e0260ee865535d"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/category2/",
+   "file": "extra/category2.html.gz",
+   "fetchedAt": "2026-12-11T12:08:49+09:00",
+   "status": 200,
+   "bytes": 103914,
+   "sha256": "116340bc9e62d8568669f83fad9e527f5ab0c4fd485444ccee228878d013424a"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/category3/",
+   "file": "extra/category3.html.gz",
+   "fetchedAt": "2026-12-11T12:08:53+09:00",
+   "status": 200,
+   "bytes": 106480,
+   "sha256": "29f7b26da314ff53452814aad62c2550f659e6284c5c27cc036cd18b0fb49769"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/category4/",
+   "file": "extra/category4.html.gz",
+   "fetchedAt": "2026-12-11T12:08:59+09:00",
+   "status": 200,
+   "bytes": 105557,
+   "sha256": "0d65769dc1a4ad17dc59795a7b9f4999168ef4c9b2995a0240883ebad912806a"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/category6/",
+   "file": "extra/category6.html.gz",
+   "fetchedAt": "2026-12-11T12:09:03+09:00",
+   "status": 200,
+   "bytes": 106363,
+   "sha256": "e5bf071aa2472f1a3d80978f46d4c16e94e6b5f4eb882e37c8ddbdc987172f2c"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/category7/",
+   "file": "extra/category7.html.gz",
+   "fetchedAt": "2026-12-11T12:09:08+09:00",
+   "status": 200,
+   "bytes": 107410,
+   "sha256": "4822562ee6fb641be16b8a22700b036ae9f53fafe3e656276aed93c63b2f1d11"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/category8/",
+   "file": "extra/category8.html.gz",
+   "fetchedAt": "2026-12-11T12:09:14+09:00",
+   "status": 200,
+   "bytes": 111171,
+   "sha256": "6d5128ff9805ed0a28d4b01212546e0c3155f23c19b5f7c4194a8c1e7ee33397"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/category9/",
+   "file": "extra/category9.html.gz",
+   "fetchedAt": "2026-12-11T12:09:19+09:00",
+   "status": 200,
+   "bytes": 106749,
+   "sha256": "88b7dc51e4ad56259375a0274edc14d57e58d49095b1f6bd9dc4c3caf7c6a1ea"
+  },
+  {
+   "url": "https://ranking-deli.jp/missekichika/hokkaido_tohoku/category1/",
+   "file": "extra/hokkaido_tohoku_category1.html.gz",
+   "fetchedAt": "2026-12-11T12:09:24+09:00",
+   "status": 200,
+   "bytes": 256541,
+   "sha256": "1870fb058dc7ab6b1c0ee21662f52b8c5f896e7ce1aee981d554184079d3a689"
+  }
+ ]
+}
