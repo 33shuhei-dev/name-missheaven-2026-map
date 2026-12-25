@@ -26,13 +26,13 @@ export default function NinzuPage() {
 
       <section className="section card prose">
         <p><strong>グランプリに必要だったのは「200人」ではなく、推定「約1,600〜5,700人」でした。</strong></p>
-        <p><Link href="/feature/kotae">特集7</Link>では、14万8183票の後ろにいた人を物語として想像しました。今回は同じ数字を、計算で見ていきます。仮定なしで言えることと、仮定を置いて広げることを分けて書きます。</p>
+        <p><Link href="/feature/kotae">特集7</Link>では、14万8183票の後ろにいた人を物語として想像しました。今回は同じ数字を、計算で見ていきます。投票のルールだけで言えることと、仮定を置いて広げることを分けて書きます。</p>
       </section>
 
       <section className="section card prose">
         <h2>結論</h2>
         <ul>
-          <li>仮定なしで言える最低ラインは<strong>約{fmt(floor3x)}人</strong></li>
+          <li>投票のルールだけで言える最低ラインは<strong>約{fmt(floor3x)}人</strong>（1人1アカウントとして計算）</li>
           <li>仮定を置いた試算では<strong>約1,600〜5,700人</strong>、中心は約2,700人</li>
           <li>2025年の投票参加（約51万人）を物差しにすると、全投票者の<strong>約0.3〜1.1%</strong></li>
           <li>200人の時点で取れる票は最大でも{fmt(ceiling200)}票。グランプリはその約{(GP_VOTES / ceiling200).toFixed(1)}倍</li>
@@ -40,10 +40,11 @@ export default function NinzuPage() {
       </section>
 
       <section className="section card prose">
-        <h2>1. 仮定なしで言えること</h2>
+        <h2>1. 投票のルールだけで言えること</h2>
         <p>1人が1人のキャストに入れられるのは最大{MAX_TICKETS}枚。ネット予約の倍率は最大{MAX_MULTIPLIER}倍。1人あたり最大{MAX_TICKETS * MAX_MULTIPLIER}票です。</p>
         <p><strong>14万8183票 ÷ 150票 ＝ 約{fmt(floor3x)}人</strong></p>
-        <p>全員が50枚を使い切り、全員が3倍だったという、実際にはありえない条件でも{fmt(floor3x)}人は必要です。倍率なしなら約{fmt(floor1x)}人。ここまでは計算だけで出る数字です。</p>
+        <p>全員が50枚を使い切り、全員が3倍だったという、実際にはありえない条件でも{fmt(floor3x)}人は必要です。倍率なしなら約{fmt(floor1x)}人。ここまでは、得票数と投票のルールだけで出る数字です。</p>
+        <p className="hint">※1人1アカウントとして計算しています。1人が複数のアカウントで投票していれば、実際の人数はこれより少なくなります。</p>
       </section>
 
       <section className="section card prose">

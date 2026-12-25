@@ -381,6 +381,6 @@ describe("特集8（14万8183票は、何人分か）", () => {
   });
   it("仮定であること・特定の誰かの話ではないこと・51万人が2025年の数字であることを書いている", () => {
     const src = readFileSync("app/feature/ninzu/page.tsx", "utf8");
-    for (const s of ["約1,600〜5,700人", "特定のキャストや店舗について言っているものではありません", "51万人は2025年の数字", "<FeatureTabs current={8} />"]) expect(src).toContain(s);
+    for (const s of ["1人1アカウントとして計算", "約1,600〜5,700人", "特定のキャストや店舗について言っているものではありません", "51万人は2025年の数字", "<FeatureTabs current={8} />"]) expect(src).toContain(s);
   });
 });
