@@ -9,7 +9,7 @@ export const FEATURES = [
   { no: 5, href: "/feature/shuppan", title: "楽しかったなら、勝ち。", lead: "出場者のみなさんへ：うれしかったことも、しんどかったことも、ぜんぶ" },
   { no: 6, href: "/feature/ouen", title: "応援も、がんばりだった。", lead: "応援する側のみなさんへ：しんどさも、うれしさも、ぜんぶ" },
   { no: 7, href: "/feature/kotae", title: "14万8183票。「200人の壁」は入口だった", lead: "結果からの予測：票の後ろに、何人いたのか" },
-  { no: 8, href: "/feature/ninzu", title: "14万8183票は、何人分か", lead: "仮定なしの最低ラインと、3つのシナリオで試算" },
+  { no: 8, href: "/feature/ninzu", title: "14万8183票は、何人分か", lead: "ルールだけで出る最低ラインと、3つのシナリオで試算" },
 ] as const;
 
 export function FeatureTabs({ current }: { current: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 }) {
