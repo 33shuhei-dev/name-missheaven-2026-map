@@ -369,3 +369,18 @@ describe("特集6：応援も、がんばりだった。（応援する側）", 
     for (const s of ["本人の了承を取る", "削除の依頼には、すぐ応じる", "詮索しない"]) expect(o).toContain(s);
   });
 });
+
+describe("特集8（14万8183票は、何人分か）", () => {
+  it("最低ラインとシナリオの人数が計算と一致する", async () => {
+    const { GP_VOTES, peopleFor } = await import("../lib/ninzu");
+    expect(Math.round(GP_VOTES / 150)).toBe(988);
+    expect(Math.round(GP_VOTES / 50)).toBe(2964);
+    expect(Math.round(peopleFor(40, 2.3))).toBe(1611);
+    expect(Math.round(peopleFor(30, 1.8))).toBe(2744);
+    expect(Math.round(peopleFor(20, 1.3))).toBe(5699);
+  });
+  it("仮定であること・特定の誰かの話ではないこと・51万人が2025年の数字であることを書いている", () => {
+    const src = readFileSync("app/feature/ninzu/page.tsx", "utf8");
+    for (const s of ["約1,600〜5,700人", "特定のキャストや店舗について言っているものではありません", "51万人は2025年の数字", "<FeatureTabs current={8} />"]) expect(src).toContain(s);
+  });
+});
