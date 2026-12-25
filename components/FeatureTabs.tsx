@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** 特集の切り替え（特集1〜7）。どの特集ページにも置いて、以前の特集が埋もれないようにする */
+/** 特集の切り替え（特集1〜8）。どの特集ページにも置いて、以前の特集が埋もれないようにする */
 export const FEATURES = [
   { no: 1, href: "/feature", title: "票は分散する。7,634人の本選を、どう戦うか", lead: "200人の人数戦と、神15の票数戦" },
   { no: 2, href: "/feature/history", title: "総選挙の歩みと、2026年の戦略", lead: "歴代の結果とルールの変化から、本選の戦い方を考える" },
@@ -9,9 +9,10 @@ export const FEATURES = [
   { no: 5, href: "/feature/shuppan", title: "楽しかったなら、勝ち。", lead: "出場者のみなさんへ：うれしかったことも、しんどかったことも、ぜんぶ" },
   { no: 6, href: "/feature/ouen", title: "応援も、がんばりだった。", lead: "応援する側のみなさんへ：しんどさも、うれしさも、ぜんぶ" },
   { no: 7, href: "/feature/kotae", title: "14万8183票。「200人の壁」は入口だった", lead: "結果からの予測：票の後ろに、何人いたのか" },
+  { no: 8, href: "/feature/ninzu", title: "14万8183票は、何人分か", lead: "仮定なしの最低ラインと、3つのシナリオで試算" },
 ] as const;
 
-export function FeatureTabs({ current }: { current: 1 | 2 | 3 | 4 | 5 | 6 | 7 }) {
+export function FeatureTabs({ current }: { current: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 }) {
   return (
     <nav className="feature-tabs" aria-label="特集の一覧">
       {FEATURES.map((f) => (
